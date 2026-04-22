@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg, #f4f7ff, #dbe7ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.login-container{
+    width:100%;
+    max-width:1100px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+/* ---------- LOGIN BOX ---------- */
+.login-box{
+    flex:1;
+    max-width:420px;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.1);
+}
+
+.login-box h1{
+    margin-bottom:30px;
+    color:#1f2a44;
+    font-size:2rem;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group input{
+    width:100%;
+    padding:15px 18px;
+    border:2px solid #d9e2ff;
+    border-radius:14px;
+    font-size:1rem;
+    outline:none;
+    transition:0.3s;
+}
+
+.input-group input:focus{
+    border-color:#6b8cff;
+    box-shadow:0 0 0 4px rgba(107,140,255,0.15);
+}
+
+.login-box button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:14px;
+    background:#6b8cff;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-box button:hover{
+    background:#5476f5;
+    transform:translateY(-2px);
+}
+
+.signup-text{
+    text-align:center;
+    margin-top:20px;
+    color:#666;
+}
+
+.signup-text a{
+    color:#6b8cff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* ---------- GIRL SIDE ---------- */
+.girl-wrapper{
+    flex:1;
+    display:flex;
+    justify-content:flex-end;
+}
+
+.girl-circle{
+    position:relative;
+    width:420px;
+    height:420px;
+    border-radius:50%;
+    background:#cfdcff;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,0.12);
+}
+
+.girl{
+    position:absolute;
+    width:100%;
+    bottom:0;
+    left:0;
+}
+
+.eyes{
+    position:absolute;
+    width:153px;
+
+    /* adjust if needed */
+    top:125px;
+    left:130px;
+
+    transition:transform 0.05s linear;
+    pointer-events:none;
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 900px){
+    .login-container{
+        flex-direction:column-reverse;
+        gap:30px;
+    }
+
+    .girl-wrapper{
+        justify-content:center;
+    }
+
+    .girl-circle{
+        width:280px;
+        height:280px;
+    }
+
+    .login-box{
+        width:100%;
+        max-width:450px;
+    }
+
+    .eyes{
+        width:48px;
+        top:82px;
+        left:114px;
+    }
+}
