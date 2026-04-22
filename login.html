@@ -10,7 +10,6 @@
 
     <div class="login-container">
 
-        <!-- Left side -->
         <div class="login-box">
             <h1>Welcome Back</h1>
 
@@ -23,20 +22,33 @@
                     <input type="password" placeholder="Password" required>
                 </div>
 
-                <button type="submit">Login</button>
+                <button type="submit" class="login-btn">Login</button>
             </form>
 
             <p class="signup-text">
                 Don't have an account?
-                <a href="#">Sign up</a>
+                <a href="signup.html">Sign up</a>
             </p>
         </div>
 
-        <!-- Right side -->
-        <div class="girl-wrapper">
+        <div class="avatar-side">
             <div class="girl-circle">
-                <img class="girl" src="images/login_girl.png" alt="Girl">
-                <img class="eyes" src="images/login_eyes.png" alt="Eyes">
+                <div class="avatar-slider" id="avatarSlider">
+                    <div class="avatar-slide">
+                        <img src="images/login_girl.png" alt="Girl avatar" class="avatar-img">
+                    </div>
+
+                    <div class="avatar-slide">
+                        <img src="images/login_boy.png" alt="Boy avatar" class="avatar-img">
+                    </div>
+                </div>
+
+                <img src="images/login_eyes.png" alt="Eyes" class="eyes" id="eyes">
+            </div>
+
+            <div class="gender-buttons">
+                <button type="button" class="gender-btn active" id="femaleBtn"><img src="images/female.png" alt="" srcset=""></button>
+                <button type="button" class="gender-btn" id="maleBtn"><img src="images/male.png" alt="" srcset=""></button>
             </div>
         </div>
 

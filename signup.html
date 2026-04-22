@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <!-- Left side -->
+        <div class="login-box">
+            <h1>Create Account</h1>
+
+            <form>
+                <div class="input-group">
+                    <input type="text" placeholder="Username" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" placeholder="Confirm Password" required>
+                </div>
+
+                <button type="submit" class="login-btn">Sign Up</button>
+            </form>
+
+            <p class="signup-text">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+        </div>
+
+        <!-- Right side -->
+          <div class="avatar-side">
+            <div class="girl-circle">
+                <div class="avatar-slider" id="avatarSlider">
+                    <div class="avatar-slide">
+                        <img src="images/login_girl.png" alt="Girl avatar" class="avatar-img">
+                    </div>
+
+                    <div class="avatar-slide">
+                        <img src="images/login_boy.png" alt="Boy avatar" class="avatar-img">
+                    </div>
+                </div>
+
+                <img src="images/login_eyes.png" alt="Eyes" class="eyes" id="eyes">
+            </div>
+
+            <div class="gender-buttons">
+                <button type="button" class="gender-btn active" id="femaleBtn"><img src="images/female.png" alt="" srcset=""></button>
+                <button type="button" class="gender-btn" id="maleBtn"><img src="images/male.png" alt="" srcset=""></button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
