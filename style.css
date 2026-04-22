@@ -7,7 +7,7 @@
 
 body{
     min-height:100vh;
-    background:linear-gradient(135deg, #f4f7ff, #dbe7ff);
+    background:linear-gradient(135deg, #44334a, #8d77a8);
     display:flex;
     justify-content:center;
     align-items:center;
@@ -27,7 +27,7 @@ body{
 .login-box{
     flex:1;
     max-width:420px;
-    background:white;
+    background:#efcdf3;
     padding:40px;
     border-radius:25px;
     box-shadow:0 20px 40px rgba(0,0,0,0.1);
@@ -35,7 +35,7 @@ body{
 
 .login-box h1{
     margin-bottom:30px;
-    color:#1f2a44;
+    color:#1b0e20;
     font-size:2rem;
 }
 
@@ -46,7 +46,7 @@ body{
 .input-group input{
     width:100%;
     padding:15px 18px;
-    border:2px solid #d9e2ff;
+    border:2px solid #1b0e20;
     border-radius:14px;
     font-size:1rem;
     outline:none;
@@ -54,8 +54,8 @@ body{
 }
 
 .input-group input:focus{
-    border-color:#6b8cff;
-    box-shadow:0 0 0 4px rgba(107,140,255,0.15);
+    border-color:#450a5d;
+    box-shadow:0 0 10px 1px #450a5d;
 }
 
 .login-box button{
@@ -63,7 +63,7 @@ body{
     padding:15px;
     border:none;
     border-radius:14px;
-    background:#6b8cff;
+    background:#450a5d;
     color:white;
     font-size:1rem;
     cursor:pointer;
@@ -71,18 +71,18 @@ body{
 }
 
 .login-box button:hover{
-    background:#5476f5;
+    background:#450a5d;
     transform:translateY(-2px);
 }
 
 .signup-text{
     text-align:center;
     margin-top:20px;
-    color:#666;
+    color:#955f91;
 }
 
 .signup-text a{
-    color:#6b8cff;
+    color:#450a5d;
     text-decoration:none;
     font-weight:bold;
 }
@@ -99,25 +99,24 @@ body{
     width:420px;
     height:420px;
     border-radius:50%;
-    background:#cfdcff;
+    background:#efcdf3;
     overflow:hidden;
     box-shadow:0 20px 40px rgba(0,0,0,0.12);
 }
-
 .girl{
     position:absolute;
-    width:100%;
+    width:70%;     /* smaller girl */
     bottom:0;
-    left:0;
+    left:50%;
+    transform:translateX(-50%);
 }
-
 .eyes{
     position:absolute;
-    width:153px;
+    width:100px;
 
     /* adjust if needed */
-    top:125px;
-    left:130px;
+    top:262px;
+    left:150px;
 
     transition:transform 0.05s linear;
     pointer-events:none;
@@ -145,8 +144,8 @@ body{
     }
 
     .eyes{
-        width:48px;
-        top:82px;
-        left:114px;
+        width:70px;
+        top:170px;
+        left:100px;
     }
 }
