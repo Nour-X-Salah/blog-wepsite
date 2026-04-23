@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insert Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="insert-blog.css">
+</head>
+<body>
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <a href="home.html"><img src="images/logo.png" alt="quill"></a>
+        </div>
+        <div class="user">Hello, <span id="username">User</span> 👋</div>
+
+
+       <div class="menu-toggle">
+    <i class="fas fa-home"></i>
+    <i class="fas fa-chevron-down arrow"></i>
+</div>
+    </header>
+
+    <!-- SIDE NAVBAR -->
+    <div class="sidebar">
+        <a href="home.html"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="all-blogs.html"><i class="fas fa-blog"></i><span>All Blogs</span></a>
+        <a href="my-blogs.html"><i class="fas fa-user"></i><span>My Blogs</span></a>
+        <a href="insert-blog.html"><i class="fas fa-plus"></i><span>Insert</span></a>
+         <a href="about.html"><i class="fas fa-users"></i><span>About Us</span></a>
+        <a href="logout.php"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+    </div>
+
+    <!--main content-->
+    <section class="insert-page">
+
+    <form id="insert-blog-form" class="blog-form">
+
+        <h2>Create New Blog</h2>
+
+        <!-- TITLE -->
+        <div class="form-group">
+            <label>Blog Title</label>
+            <input type="text" id="blog-title" name="title" required>
+        </div>
+
+        <!-- SOURCE URL -->
+        <div class="form-group">
+            <label>Source URL</label>
+            <input type="url" id="blog-url" name="url" placeholder="https://..." required>
+        </div>
+
+        <!-- CATEGORY -->
+        <div class="form-group">
+            <label>Category</label>
+
+            <div class="radio-group">
+                <label><input type="radio" name="category" value="programming"> Programming</label>
+                <label><input type="radio" name="category" value="networks"> Networks</label>
+                <label><input type="radio" name="category" value="ai"> AI</label>
+                <label><input type="radio" name="category" value="other" id="custom_category"> Other</label>
+            </div>
+
+            <!-- Custom category -->
+            <input type="text" id="custom-category-input" name="custom_category" placeholder="Enter custom category">
+        </div>
+
+        <!-- CONTENT -->
+        <div class="form-group">
+            <label>Content</label>
+            <textarea id="blog-content" name="content" rows="5" required></textarea>
+        </div>
+
+        <!-- IMAGE -->
+       <div class="form-group">
+    <label>Upload Image</label>
+
+    <div class="custom-upload">
+        <label for="blog-image" class="upload-btn">
+    <i class="fas fa-image"></i> Choose Image
+</label>
+ <span id="file-name">No file selected</span>
+        <input type="file" id="blog-image" name="image" accept="image/*">
+    </div>
+
+    <!-- image preview -->
+    <img id="image-preview" />
+</div>
+        <!-- BUTTONS -->
+        <div class="form-buttons">
+            <button type="submit">Submit</button>
+            <button type="reset" class="reset-btn">Reset</button>
+        </div>
+
+    </form>
+
+</section>
+   
+
+
+
+
+
+
+     <footer class="footer">
+        <p>Website made by Ena, Sezar and Nour</p>
+        <div class="links">
+            <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+            <a href="https://www.github.com" target="_blank">GitHub</a>
+            <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="insert-blog.js"></script>
+</body>
+</html>
