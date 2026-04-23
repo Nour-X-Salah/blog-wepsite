@@ -14,8 +14,16 @@
 
     <!-- HEADER -->
     <header class="header">
-        <div class="logo">MyBlog</div>
+        <div class="logo">
+            <a href="home.html"><img src="images/logo.png" alt="quill"></a>
+        </div>
         <div class="user">Hello, <span id="username">User</span> 👋</div>
+
+
+       <div class="menu-toggle">
+    <i class="fas fa-home"></i>
+    <i class="fas fa-chevron-down arrow"></i>
+</div>
     </header>
 
     <!-- SIDE NAVBAR -->
@@ -32,7 +40,7 @@
 
 <section class="hero">
 
-    <img src="images/hero_img.jpg" alt="Hero Image">
+   
 
     <div class="intro-box">
         <h2>Welcome to your blog space</h2>
@@ -43,6 +51,34 @@
     </div>
 
 </section>
+
+<section class="about-section">
+
+    <div class="about-box">
+        <img src="images/techno.jpg!w700wp" alt="IT">
+        
+        <div class="about-text">
+            <h3>About Our Platform</h3>
+            <p>
+                Our website is focused on technology and innovation. 
+                Here you can explore topics like programming, networking, 
+                and artificial intelligence. We aim to create a space where 
+                users can learn, share knowledge, and grow in the IT field.
+            </p>
+        </div>
+    </div>
+
+    <div class="insert-btn-container">
+    <a href="insert-blog.html" class="insert-btn add-btn">
+        add your blog!
+    </a>
+    <a href="all-blogs.html" class="insert-btn view-btn">
+        View All Blogs
+    </a>
+
+</div>
+</section>
+
 </main>
     <!-- FOOTER -->
     <footer class="footer">
@@ -53,6 +89,9 @@
             <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
         </div>
     </footer>
+
+
+    <script src="home.js"></script>
 
 </body>
 </html>

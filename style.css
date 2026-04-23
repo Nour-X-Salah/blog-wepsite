@@ -14,6 +14,22 @@ body {
     font-family: Arial, sans-serif;
     background: linear-gradient(135deg, #44334a, #8d77a8);
 }
+.logo{
+    width: 200px;
+    padding: 10px;
+}
+.logo img{
+    width: 110px;
+    height: 110px;
+
+}
+
+.user{
+    font-size:1.2rem;
+    padding: 20px;
+    color: #f7d6fb;
+    font-style: italic;
+}
 
 .login-container {
     width: 100%;
