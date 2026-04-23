@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blogs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="my-blogs.css">
+</head>
+<body>
+     <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <a href="home.html"><img src="images/logo.png" alt="quill"></a>
+        </div>
+        <div class="user">Hello, <span id="username">User</span> 👋</div>
+
+
+       <div class="menu-toggle">
+    <i class="fas fa-home"></i>
+    <i class="fas fa-chevron-down arrow"></i>
+</div>
+    </header>
+
+    <!-- SIDE NAVBAR -->
+    <div class="sidebar">
+        <a href="home.html"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="all-blogs.html"><i class="fas fa-blog"></i><span>All Blogs</span></a>
+        <a href="my-blogs.html"><i class="fas fa-user"></i><span>My Blogs</span></a>
+        <a href="insert-blog.html"><i class="fas fa-plus"></i><span>Insert</span></a>
+         <a href="about.html"><i class="fas fa-users"></i><span>About Us</span></a>
+        <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+    </div>
+
+
+
+    <section class="my-blogs-page">
+
+    <h2 class="page-title">My Blogs</h2>
+
+    <div id="my-blogs-container">
+
+        <!-- Example -->
+        <div class="my-blog-card">
+            <div class="blog-info">
+                <h3>My Blog Title</h3>
+                <p>AI • 2026-04-23</p>
+            </div>
+
+            <div class="blog-actions">
+                <a href="blog-details.html?id=1" class="btn details">Details</a>
+                <a href="edit-blog.html?id=1" class="btn edit">Edit</a>
+                <button class="btn delete">Delete</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+      <!-- FOOTER -->
+    <footer class="footer">
+        <p>Website made by Ena, Sezar and Nour</p>
+        <div class="links">
+            <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+            <a href="https://www.github.com" target="_blank">GitHub</a>
+            <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="my-blogs.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+    const logoutBtn = document.getElementById("logout-btn");
+
+    if (!logoutBtn) return;
+
+    logoutBtn.addEventListener("click", function(e){
+        e.preventDefault();
+
+        const confirmLogout = confirm("Are you sure you want to log out?");
+
+        if(confirmLogout){
+            window.location.href = "logout.php";
+        }
+    });
+
+});
+    </script>
+</body>
+</html>

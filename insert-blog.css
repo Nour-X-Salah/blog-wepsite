@@ -167,6 +167,9 @@ body {
 
     border:2px solid #caa0d8; /* optional nice border */
 }
+textarea{
+    resize: none;
+}
 
 @media (max-width: 900px) {
     .blog-form {

@@ -33,7 +33,7 @@
         <a href="my-blogs.html"><i class="fas fa-user"></i><span>My Blogs</span></a>
         <a href="insert-blog.html"><i class="fas fa-plus"></i><span>Insert</span></a>
          <a href="about.html"><i class="fas fa-users"></i><span>About Us</span></a>
-        <a href="logout.php"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+       <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
     </div>
 
     <!--main content-->
@@ -118,5 +118,24 @@
 
     <script src="script.js"></script>
     <script src="insert-blog.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+    const logoutBtn = document.getElementById("logout-btn");
+
+    if (!logoutBtn) return;
+
+    logoutBtn.addEventListener("click", function(e){
+        e.preventDefault();
+
+        const confirmLogout = confirm("Are you sure you want to log out?");
+
+        if(confirmLogout){
+            window.location.href = "logout.php";
+        }
+    });
+
+});
+    </script>
 </body>
 </html>
