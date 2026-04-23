@@ -8,6 +8,7 @@ body {
     min-height: 100vh;
     padding: 20px;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     font-family: Arial, sans-serif;
@@ -163,6 +164,11 @@ body {
     background: #e2c6ed;
     box-shadow: 0 0 0 2px 3px rgb(236, 181, 228);
 }
+
+
+
+
+
 
 /* RESPONSIVE */
 @media (max-width: 900px) {
