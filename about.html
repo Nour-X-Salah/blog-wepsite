@@ -1,1 +1,125 @@
-!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+  <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <a href="home.html"><img src="images/logo.png" alt="quill"></a>
+        </div>
+        <div class="user">Hello, <span id="username">User</span> 👋</div>
+
+
+       <div class="menu-toggle">
+    <i class="fas fa-home"></i>
+    <i class="fas fa-chevron-down arrow"></i>
+</div>
+    </header>
+
+    <!-- SIDE NAVBAR -->
+    <div class="sidebar">
+        <a href="home.html"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="all-blogs.html"><i class="fas fa-blog"></i><span>All Blogs</span></a>
+        <a href="my-blogs.html"><i class="fas fa-user"></i><span>My Blogs</span></a>
+        <a href="insert-blog.html"><i class="fas fa-plus"></i><span>Insert</span></a>
+         <a href="about.html"><i class="fas fa-users"></i><span>About Us</span></a>
+        <a href="logout.php"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+    </div>
+
+    <!--main content-->
+   <section class="about-us">
+
+    <p class="aboutus-intro">
+        We are a team of IT students passionate about building modern web experiences.
+        Hover over our pictures to know more, and click to read a little extra about each of us.
+    </p>
+
+    <div class="team">
+
+        <div class="member" onclick="toggleBio(this)">
+            <div class="img-box">
+                <img src="images/ena.png" class="default" alt="Ena">
+                <img src="images/ena.smile.png" class="hover-img" alt="Ena smiling">
+            </div>
+            <div class="info">
+                <h3>Ena</h3>
+                <p>Age: 20</p>
+                <p>Major: IT</p>
+            </div>
+            <div class="click-bio">
+                Ena loves creative design and enjoys building user interfaces that feel simple, elegant, and friendly.
+            </div>
+        </div>
+
+        <div class="member" onclick="toggleBio(this)">
+            <div class="img-box">
+                <img src="images/nour.png" class="default" alt="Nour">
+                <img src="images/nour.wave.png" class="hover-img" alt="Nour waving">
+            </div>
+            <div class="info">
+                <h3>Nour</h3>
+                <p>Age: 21</p>
+                <p>Major: IT</p>
+            </div>
+            <div class="click-bio">
+                Nour enjoys web development and likes turning ideas into interactive pages with clean structure.
+            </div>
+        </div>
+
+        <div class="member" onclick="toggleBio(this)">
+            <div class="img-box">
+                <img src="images/sezar.png" class="default" alt="Sezar">
+                <img src="images/sezar.glare.png" class="hover-img" alt="Sezar glare">
+            </div>
+            <div class="info">
+                <h3>Sezar</h3>
+                <p>Age: 22</p>
+                <p>Major: IT</p>
+            </div>
+            <div class="click-bio">
+                Sezar likes solving technical problems and focuses on making projects work smoothly and efficiently.
+            </div>
+        </div>
+
+    </div>
+
+    <div class="contact-box">
+        <h3>Contact Us</h3>
+        <p><strong>Email:</strong> teamblog@example.com</p>
+        <p><strong>Phone:</strong> +962 7 9000 0000</p>
+        <p><strong>Social Media:</strong> Instagram, Facebook, GitHub</p>
+    </div>
+
+</section>
+
+
+
+
+
+
+     <footer class="footer">
+        <p>Website made by Ena, Sezar and Nour</p>
+        <div class="links">
+            <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+            <a href="https://www.github.com" target="_blank">GitHub</a>
+            <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="about.js"></script>
+
+    
+</body>
+</html>
