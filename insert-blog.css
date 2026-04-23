@@ -31,7 +31,7 @@ body {
     background:#f3d6f7;
     padding:30px;
     border-radius:20px;
-    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+    box-shadow:0 0 10px 10px rgba(219, 163, 210, 0.2);
 }
 
 .blog-form h2{
@@ -166,4 +166,16 @@ body {
     display:none;
 
     border:2px solid #caa0d8; /* optional nice border */
+}
+
+@media (max-width: 900px) {
+    .blog-form {
+        padding: 20px;
+        margin-right: 50px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
 }
