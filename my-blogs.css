@@ -97,6 +97,27 @@ body {
 
 .my-blogs-page{
     margin-left:0;
+    width:75%;
+}
+
+.my-blog-card{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.blog-actions{
+    width:100%;
+    justify-content:space-between;
+}
+
+}
+
+
+@media (max-width:500px){
+
+.my-blogs-page{
+    margin-left:0;
     width:100%;
 }
 
@@ -112,3 +133,5 @@ body {
 }
 
 }
+
+

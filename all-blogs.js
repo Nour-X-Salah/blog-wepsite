@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!container) return; // safety (no crash on other pages)
 
     // 🔥 CHANGE THIS to your real backend URL
-    const API_URL = "http://localhost/api/blogs/read.php";
+    const API_URL = "http://localhost/api/blogs.php";
 
     fetch(API_URL)
         .then(response => response.json())
@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
                                 ${blog.category} • ${formatDate(blog.created_at)}
                             </p>
 
-                            <a href="blog-details.html?id=${blog.id}" class="details-btn">
+                            <a href="additional/blog-details.html?id=${blog.id}" class="details-btn">
                                 Details
                             </a>
                         </div>

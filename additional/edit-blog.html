@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Blog</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="edit-blog.css">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="logo">
+        <a href="home.html"><img src="../images/logo.png"></a>
+    </div>
+
+    <div class="user">Hello, User 👋</div>
+
+    <div class="menu-toggle">
+        <i class="fas fa-home"></i>
+        <i class="fas fa-chevron-down arrow"></i>
+    </div>
+</header>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <a href="../home.html"><i class="fas fa-home"></i><span>Home</span></a>
+    <a href="../all-blogs.html"><i class="fas fa-blog"></i><span>All Blogs</span></a>
+    <a href="../my-blogs.html"><i class="fas fa-user"></i><span>My Blogs</span></a>
+    <a href="../insert-blog.html"><i class="fas fa-plus"></i><span>Insert</span></a>
+    <a href="../about.html"><i class="fas fa-users"></i><span>About Us</span></a>
+    <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+</div>
+
+<!-- PAGE -->
+<section class="edit-page">
+
+    <form id="edit-blog-form" class="blog-form">
+
+        <h2>Edit Blog</h2>
+
+        <!-- TITLE -->
+        <div class="form-group">
+            <label>Blog Title</label>
+            <input type="text" id="edit-title" name="title" required>
+        </div>
+
+        <!-- SOURCE -->
+        <div class="form-group">
+            <label>Source URL</label>
+            <input type="url" id="edit-url" name="url">
+        </div>
+
+        <!-- CATEGORY -->
+        <div class="form-group">
+            <label>Category</label>
+
+            <div class="radio-group">
+                <label><input type="radio" name="category" value="programming"> Programming</label>
+                <label><input type="radio" name="category" value="networks"> Networks</label>
+                <label><input type="radio" name="category" value="ai"> AI</label>
+                <label><input type="radio" name="category" value="other" id="edit-custom-radio"> Other</label>
+            </div>
+
+            <input type="text" id="edit-custom-category" name="custom_category" placeholder="Enter custom category">
+        </div>
+
+        <!-- CONTENT -->
+        <div class="form-group">
+            <label>Content</label>
+            <textarea id="edit-content" name="content" rows="5"></textarea>
+        </div>
+
+        <!-- IMAGE -->
+        <div class="form-group">
+            <label>Update Image</label>
+
+            <div class="custom-upload">
+                <label for="edit-image" class="upload-btn">
+                    <i class="fas fa-image"></i> Change Image
+                </label>
+                <span id="file-name">No file selected</span>
+                <input type="file" id="edit-image" name="image">
+            </div>
+
+            <img id="image-preview">
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="form-buttons">
+            <button type="submit" class="update-btn">Update</button>
+            <button type="button" class="delete-btn">Delete</button>
+        </div>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+ <footer class="footer">
+        <p>Website made by Ena, Sezar and Nour</p>
+        <div class="links">
+            <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+            <a href="https://www.github.com" target="_blank">GitHub</a>
+            <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+        </div>
+    </footer>
+
+<script src="../script.js"></script>
+<script src="edit-blog.js"></script>
+<script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+    const logoutBtn = document.getElementById("logout-btn");
+
+    if (!logoutBtn) return;
+
+    logoutBtn.addEventListener("click", function(e){
+        e.preventDefault();
+
+        const confirmLogout = confirm("Are you sure you want to log out?");
+
+        if(confirmLogout){
+            window.location.href = "logout.php";
+        }
+    });
+
+});
+    </script>
+
+</body>
+</html>

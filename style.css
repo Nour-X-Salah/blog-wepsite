@@ -27,8 +27,11 @@ body {
   color: #f7d6fb;
   font-style: italic;
 }
+
+
 .menu-toggle {
   display: none; /* hidden by default */
+  
 }
 .arrow {
   font-size: 12px;

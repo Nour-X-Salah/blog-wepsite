@@ -15,15 +15,29 @@ myBlogs.forEach(blog => {
             </div>
 
             <div class="blog-actions">
-                <a href="blog-details.html?id=${blog.id}" class="btn details">Details</a>
-                <a href="edit-blog.html?id=${blog.id}" class="btn edit">Edit</a>
+                <a href="additional/blog-details.html?id=${blog.id}" class="btn details">Details</a>
+                <a href="additional/edit-blog.html?id=${blog.id}" class="btn edit">Edit</a>
                 <button class="btn delete" onclick="deleteBlog(${blog.id})">Delete</button>
             </div>
 
         </div>
     `;
 });
+document.addEventListener("click", function(e){
 
-function deleteBlog(id){
-    alert("Delete blog with ID: " + id);
-}
+    if(e.target.classList.contains("delete")){
+
+        const blogId = e.target.getAttribute("data-id");
+
+        const confirmDelete = confirm("Are you sure you want to delete this blog?");
+        if(!confirmDelete) return;
+
+        // remove from UI
+        e.target.closest(".my-blog-card").remove();
+
+        console.log("Deleted blog:", blogId);
+
+        // backend later here
+    }
+
+});

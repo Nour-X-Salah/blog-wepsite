@@ -160,7 +160,7 @@ body {
 
 
 
-@media (max-width: 900px){
+@media (max-width: 1250px) {
 
 
     .intro-box{
@@ -172,6 +172,52 @@ body {
 
 
 /* ===== HERO FULL WIDTH ===== */
+.hero{
+    margin-left:0;
+    width:100%;
+}
+
+/* ===== ABOUT SECTION STACK ===== */
+.about-section{
+    flex-direction:column;
+    align-items:center;
+    margin-left:0;
+    width:100%;
+}
+
+/* ABOUT BOX */
+.about-box{
+    flex-direction:column;
+    text-align:center;
+}
+
+/* MAKE IMAGE CIRCLE */
+.about-box img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+     object-fit:cover;
+       border:4px solid #f9d3f4;
+}
+
+/* ===== BUTTONS BELOW ===== */
+.insert-btn-container{
+    margin-top:30px;
+    margin-left: 18%;
+}
+
+/* ===== FOOTER FULL WIDTH ===== */
+.footer{
+    margin-left:0;
+    width:100%;
+}
+
+}
+
+
+    @media (max-width: 500px) {
+
+/*  HERO FULL WIDTH  */
 .hero{
     margin-left:0;
     width:100%;

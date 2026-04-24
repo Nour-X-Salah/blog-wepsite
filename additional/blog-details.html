@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Details</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="blog-details.css">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="logo">
+        <a href="../home.html"><img src="../images/logo.png"></a>
+    </div>
+
+    <div class="user">Hello, <span id="username">User</span> 👋</div>
+
+    <div class="menu-toggle">
+        <i class="fas fa-home"></i>
+        <i class="fas fa-chevron-down arrow"></i>
+    </div>
+</header>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <a href="../home.html"><i class="fas fa-home"></i><span>Home</span></a>
+    <a href="../all-blogs.html"><i class="fas fa-blog"></i><span>All Blogs</span></a>
+    <a href="../my-blogs.html"><i class="fas fa-user"></i><span>My Blogs</span></a>
+    <a href="../insert-blog.html"><i class="fas fa-plus"></i><span>Insert</span></a>
+    <a href="../about.html"><i class="fas fa-users"></i><span>About Us</span></a>
+    <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+</div>
+
+<!-- MAIN -->
+<section class="details-page">
+
+    <div class="details-container">
+
+        <!-- BACK BUTTON -->
+        <a href="../all-blogs.html" class="back-btn">
+            <i class="fas fa-arrow-left"></i> Back
+        </a>
+
+        <!-- BLOG TITLE -->
+        <h1 id="blog-title">Blog Title</h1>
+
+        <!-- META -->
+        <p class="meta" id="blog-meta">
+            Programming • 2026-04-24
+        </p>
+
+        <!-- IMAGE -->
+        <img id="blog-image" src="../images/sample.jpg" alt="blog image">
+
+        <!-- CONTENT -->
+        <div class="blog-content" id="blog-content">
+            <p>
+                This is where the blog content will appear. 
+                It will be loaded dynamically later using JavaScript.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>Website made by Ena, Sezar and Nour</p>
+    <div class="links">
+        <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+        <a href="https://www.github.com" target="_blank">GitHub</a>
+        <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+    </div>
+</footer>
+
+<script src="../script.js"></script>
+<script src="blog-details.js"></script>
+  <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+    const logoutBtn = document.getElementById("logout-btn");
+
+    if (!logoutBtn) return;
+
+    logoutBtn.addEventListener("click", function(e){
+        e.preventDefault();
+
+        const confirmLogout = confirm("Are you sure you want to log out?");
+
+        if(confirmLogout){
+            window.location.href = "logout.php";
+        }
+    });
+
+});
+    </script>
+
+</body>
+</html>

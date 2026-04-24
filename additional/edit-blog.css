@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #44334a, #8d77a8);
+}
+
+/* PAGE */
+.edit-page{
+    margin-top:100px;
+    margin-left:70px;
+    margin-bottom: 30px;
+    width:calc(100% - 70px);
+    display:flex;
+    justify-content:center;
+}
+
+/* FORM */
+.blog-form{
+    width:100%;
+    max-width:600px;
+    background:#f3d6f7;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 10px 10px rgba(219, 163, 210, 0.2);
+}
+
+.blog-form h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#2c1a35;
+    text-decoration: underline #6b0670;
+}
+
+/* INPUT GROUP */
+.form-group{
+    margin-bottom:18px;
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group label{
+    margin-bottom:6px;
+    font-weight:bold;
+    color:#3d254a;
+}
+
+.form-group input,
+.form-group textarea{
+    padding:10px;
+    border-radius:10px;
+    border:2px solid #caa0d8;
+    outline:none;
+    transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    border-color:#7b2cbf;
+    box-shadow:0 0 8px rgba(123,44,191,0.4);
+}
+
+/* RADIO */
+.radio-group{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.radio-group label{
+    background:#e9c9f2;
+    padding:6px 12px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* CUSTOM CATEGORY */
+#edit-custom-category{
+    margin-top:10px;
+    display:none;
+}
+
+/* BUTTONS */
+.form-buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+}
+
+.form-buttons button{
+    padding:12px 20px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+/* UPDATE BUTTON */
+.update-btn{
+    background:#480249;
+    color:#f3e9f1;
+}
+
+/* DELETE BUTTON */
+.delete-btn{
+    background:#e2bbd5;
+}
+
+/* hover */
+.form-buttons button:hover{
+    transform:translateY(-2px);
+}
+
+/* hide default input */
+#edit-image{
+    display:none;
+}
+
+/* container */
+.custom-upload{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-top:10px;
+}
+
+/* button */
+.upload-btn{
+    padding:10px;
+    background:linear-gradient(135deg, #4b055e, #f0cff2);
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.upload-btn:hover{
+    transform:scale(1.05);
+}
+
+/* file name */
+#file-name{
+    font-size:14px;
+    color:#3d254a;
+}
+
+/* preview */
+#image-preview{
+    margin-top:10px;
+
+    width:120px;
+    height:120px;
+
+    object-fit:cover;
+    border-radius:10px;
+
+    display:none;
+
+    border:2px solid #caa0d8;
+}
+
+/* TEXTAREA FIX */
+textarea{
+    resize:none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1250px) {
+    .blog-form {
+        padding: 20px;
+        margin-right: 50px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

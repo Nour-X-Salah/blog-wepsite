@@ -22,7 +22,7 @@
         <div class="login-box">
             <h1>Create Account</h1>
 
-            <form>
+            <form id="signup-form">
                 <div class="input-group">
                     <input id="register-username" name="username" type="text" placeholder="Username" required>
                 </div>
@@ -80,5 +80,81 @@
     </footer>
 
     <script src="login.js"></script>
+    <script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const form = document.getElementById("signup-form");
+
+    const usernameInput = document.getElementById("register-username");
+    const emailInput = document.getElementById("register-email");
+    const passwordInput = document.getElementById("register-password");
+    const repasswordInput = document.getElementById("register-repassword");
+
+    if (!form) return;
+
+    form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const username = usernameInput.value.trim();
+        const email = emailInput.value.trim();
+        const password = passwordInput.value.trim();
+        const repassword = repasswordInput.value.trim();
+
+        /***********************
+         * VALIDATION
+         ***********************/
+        if (!username || !email || !password || !repassword) {
+            alert("Please fill all fields");
+            return;
+        }
+
+        if (password !== repassword) {
+            alert("Passwords do not match");
+            return;
+        }
+
+        if (password.length < 6) {
+            alert("Password must be at least 6 characters");
+            return;
+        }
+
+        /***********************
+         * SEND TO BACKEND
+         ***********************/
+        fetch("http://localhost/api/register.php", {  // 🔥 CHANGE IF NEEDED
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                username: username,
+                email: email,
+                password: password
+            })
+        })
+        .then(res => res.json())
+        .then(data => {
+
+            if (data.success) {
+
+                alert(data.message || "Account created successfully");
+
+                // ✅ redirect to login
+                window.location.href = "login.html";
+
+            } else {
+                alert(data.message || "Signup failed");
+            }
+
+        })
+        .catch(err => {
+            console.error(err);
+            alert("Server error");
+        });
+
+    });
+
+});
+</script>
 </body>
 </html>

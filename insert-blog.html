@@ -137,5 +137,153 @@
 
 });
     </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+    /***********************
+     * ELEMENTS
+     ***********************/
+    const form = document.getElementById("insert-blog-form");
+
+    const titleInput = document.getElementById("blog-title");
+    const urlInput = document.getElementById("blog-url");
+    const contentInput = document.getElementById("blog-content");
+
+    const categoryRadios = document.querySelectorAll("input[name='category']");
+    const customCategoryInput = document.getElementById("custom-category-input");
+    const customRadio = document.getElementById("custom_category");
+
+    const imageInput = document.getElementById("blog-image");
+    const preview = document.getElementById("image-preview");
+    const fileName = document.getElementById("file-name");
+
+    if (!form) return;
+
+    /***********************
+     * SHOW CUSTOM CATEGORY
+     ***********************/
+    categoryRadios.forEach(radio => {
+        radio.addEventListener("change", () => {
+            if (radio.value === "other") {
+                customCategoryInput.style.display = "block";
+            } else {
+                customCategoryInput.style.display = "none";
+                customCategoryInput.value = "";
+            }
+        });
+    });
+
+    /***********************
+     * IMAGE PREVIEW
+     ***********************/
+    imageInput.addEventListener("change", () => {
+
+        const file = imageInput.files[0];
+
+        if (!file) return;
+
+        fileName.textContent = file.name;
+
+        // hide old image
+        preview.style.display = "none";
+
+        const reader = new FileReader();
+        reader.onload = function (e) {
+            preview.src = e.target.result;
+            preview.style.display = "block";
+        };
+
+        reader.readAsDataURL(file);
+    });
+
+    /***********************
+     * SUBMIT BLOG
+     ***********************/
+    form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const title = titleInput.value.trim();
+        const url = urlInput.value.trim();
+        const content = contentInput.value.trim();
+
+        const selected = document.querySelector("input[name='category']:checked");
+
+        if (!title || !url || !content || !selected) {
+            alert("Please fill all fields");
+            return;
+        }
+
+        let category = selected.value;
+
+        if (category === "other") {
+            category = customCategoryInput.value.trim();
+
+            if (!category) {
+                alert("Please enter custom category");
+                return;
+            }
+        }
+
+        const userId = localStorage.getItem("user_id");
+
+        if (!userId) {
+            alert("You must be logged in");
+            window.location.href = "login.html";
+            return;
+        }
+
+        /***********************
+         * FORM DATA (IMPORTANT)
+         ***********************/
+        const formData = new FormData();
+
+        formData.append("title", title);
+        formData.append("source", url);
+        formData.append("content", content);
+        formData.append("category", category);
+        formData.append("user_id", userId);
+
+        if (imageInput.files[0]) {
+            formData.append("image", imageInput.files[0]);
+        }
+
+        /***********************
+         * SEND TO BACKEND
+         ***********************/
+        fetch("http://localhost/api/blog/create-blog.php", { // 🔥 CHANGE IF NEEDED
+            method: "POST",
+            body: formData
+        })
+        .then(res => res.json())
+        .then(data => {
+
+            if (data.success) {
+                alert("Blog created successfully");
+
+                // go to my blogs
+                window.location.href = "my-blogs.html";
+            } else {
+                alert(data.message || "Failed to create blog");
+            }
+
+        })
+        .catch(err => {
+            console.error(err);
+            alert("Server error");
+        });
+
+    });
+
+    /***********************
+     * RESET FORM CLEANUP
+     ***********************/
+    form.addEventListener("reset", () => {
+        preview.style.display = "none";
+        fileName.textContent = "No file selected";
+        customCategoryInput.style.display = "none";
+    });
+
+});
+    </script>
 </body>
 </html>
